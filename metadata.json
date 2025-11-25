@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SpieM v4",
+  "description": "A next-generation AI coding workspace powered by Gemini models (Flash, Pro, Nano Banana). Features real-time code generation, browser control, and project planning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
